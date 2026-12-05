@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "settings_1",
+  "version": "${version}",
+  "name": "settings 1",
+  "description": "Extra keybinds for any action, edited in a separate settings screen.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.settings1.Settings1Mod"]
+  },
+  "mixins": ["settings_1.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
